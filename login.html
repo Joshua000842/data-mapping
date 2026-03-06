@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CCS Portal Login</title>
+<link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="login-box">
+
+<h2>CCS Portal</h2>
+<p>College of Computer Studies</p>
+
+<form onsubmit="login(event)">
+
+<div class="input-group">
+<label>Username</label>
+<input type="text" id="username" required>
+</div>
+
+<div class="input-group">
+<label>Password</label>
+<input type="password" id="password" required>
+</div>
+
+<button type="submit">Login</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script>
+function login(event){
+event.preventDefault();
+
+let user = document.getElementById("username").value;
+let pass = document.getElementById("password").value;
+
+if(user === "admin" && pass === "1234"){
+window.location.href = "dashboard.html";
+}else{
+alert("Invalid Username or Password");
+}
+}
+</script>
+
+</body>
+</html>
